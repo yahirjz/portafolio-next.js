@@ -140,8 +140,8 @@ const projects: Project[] = [
 // Contenido en español. La versión en inglés vive en data.en.ts y debe
 // mantener la misma forma (TypeScript avisa si falta algo).
 export const data = {
-    name: "Jair Rodríguez",
-    role: "Full Stack Developer",
+    name: "Jaime Jair Rodríguez Juares",
+    role: "Jr. Full Stack Developer",
     location: "México",
     experience: "2+ años",
     cv: "/cv/Jaime_Jair_Rodriguez_CV_ES.pdf",

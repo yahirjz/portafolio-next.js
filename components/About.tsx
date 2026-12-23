@@ -60,7 +60,7 @@ const About = ({ locale }: { locale: Locale }) => {
                             {t.about.intro} {data.about.intro}
                         </p>
 
-                        <ol aria-label={t.about.focusLabel} className="m-0 mt-7 grid list-none grid-cols-1 gap-x-6 gap-y-3 p-0 sm:grid-cols-2">
+                        <ol aria-label={t.about.focusLabel} className="m-0 mt-7 grid list-none grid-cols-1 gap-x-6 gap-y-3 p-0 sm:grid-cols-2 lg:grid-cols-1 min-[87.5rem]:grid-cols-2">
                             {data.about.focus.map((item, i) => (
                                 <li key={item.label} className="flex items-baseline gap-3 border-b border-night/10 pb-3 text-[15px] font-semibold text-night">
                                     <span className="font-mono text-[12px] text-[#b06f00]">{String(i + 1).padStart(2, "0")}</span>

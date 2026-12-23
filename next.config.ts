@@ -18,6 +18,8 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       { source: "/proyecto/sportixa", destination: "/proyecto/inphera", permanent: true },
+      // La tarjeta digital /jr ya no existe: los enlaces compartidos llevan a la portada.
+      { source: "/jr", destination: "/", permanent: false },
       // El CV viejo ya enviado en solicitudes ahora abre el CV actualizado en español.
       { source: "/CV_Jair_Formato_Base.pdf", destination: "/cv/Jaime_Jair_Rodriguez_CV_ES.pdf", permanent: false },
     ];

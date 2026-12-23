@@ -10,7 +10,7 @@ const Footer = ({ locale }: { locale: Locale }) => {
         <footer className="border-t border-white/[0.08] bg-night px-5 py-8 sm:px-10 lg:px-14">
             <div className="mx-auto flex max-w-[1320px] flex-wrap items-center justify-between gap-x-8 gap-y-5 text-sm text-white/50">
                 <div className="flex items-center gap-5">
-                    <Image src="/jr/monograma.png" alt="" aria-hidden="true" width={1120} height={528} className="h-auto w-14" />
+                    <Image src="/monograma.png" alt="" aria-hidden="true" width={1120} height={528} className="h-auto w-14" />
                     <span>© {new Date().getFullYear()} {data.name} · {data.location}</span>
                 </div>
                 <div className="flex items-center gap-6">

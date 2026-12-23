@@ -58,7 +58,7 @@ const SideNav = ({ locale }: { locale: Locale }) => {
             {/* ---------- Escritorio: barra lateral ---------- */}
             <aside className="fixed inset-y-0 left-0 z-50 hidden w-[112px] flex-col items-center border-r border-white/[0.08] bg-night py-8 lg:flex">
                 <Link href={paths.home(locale)} aria-label="Jair Rodríguez" className="transition-transform duration-300 hover:scale-105">
-                    <Image src="/jr/monograma.png" alt="" aria-hidden="true" width={1120} height={528} priority className="h-auto w-[72px]" />
+                    <Image src="/monograma.png" alt="" aria-hidden="true" width={1120} height={528} priority className="h-auto w-[72px]" />
                 </Link>
 
                 <nav aria-label={t.nav.label} className="mt-14 w-full">
@@ -107,7 +107,7 @@ const SideNav = ({ locale }: { locale: Locale }) => {
             <header className="fixed inset-x-0 top-0 z-50 border-b border-white/[0.08] bg-night/85 backdrop-blur-md lg:hidden">
                 <div className="flex items-center justify-between gap-3 px-4 py-3">
                     <Link href={paths.home(locale)} aria-label="Jair Rodríguez" onClick={() => setOpen(false)}>
-                        <Image src="/jr/monograma.png" alt="" aria-hidden="true" width={1120} height={528} priority className="h-auto w-[60px]" />
+                        <Image src="/monograma.png" alt="" aria-hidden="true" width={1120} height={528} priority className="h-auto w-[60px]" />
                     </Link>
                     <div className="flex items-center gap-2">
                         <LanguageSwitch locale={locale} />

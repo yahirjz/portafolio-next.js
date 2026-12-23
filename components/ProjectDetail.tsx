@@ -288,7 +288,7 @@ export default function ProjectDetail({ locale, slug }: { locale: Locale; slug: 
         <div className="relative mx-auto max-w-5xl px-5 pt-8 sm:px-6 sm:pt-12">
             <div className="mb-10 flex items-center justify-between gap-4">
             <Link href={paths.home(locale)} aria-label="Jair Rodríguez" className="transition-transform duration-300 hover:scale-105">
-                <Image src="/jr/monograma.png" alt="" aria-hidden="true" width={1120} height={528} priority className="h-auto w-16" />
+                <Image src="/monograma.png" alt="" aria-hidden="true" width={1120} height={528} priority className="h-auto w-16" />
             </Link>
 
             <LanguageSwitch locale={locale} />

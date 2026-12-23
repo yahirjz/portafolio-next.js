@@ -1,22 +1,24 @@
-import { JetBrains_Mono, Manrope, Sora } from "next/font/google";
+import localFont from "next/font/local";
 
+// Las fuentes viven en el proyecto para que el build no dependa de Google Fonts.
+// Son archivos variables (un solo .woff2 cubre todo el rango de pesos), subconjunto latin.
 // Sora: títulos. Manrope: textos e interfaz.
-const sora = Sora({
+const sora = localFont({
+  src: "./fonts-files/sora.woff2",
   variable: "--font-sora",
-  subsets: ["latin"],
-  weight: ["500", "600", "700", "800"],
+  weight: "500 800",
 });
 
-const manrope = Manrope({
+const manrope = localFont({
+  src: "./fonts-files/manrope.woff2",
   variable: "--font-manrope",
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800"],
+  weight: "400 800",
 });
 
-const jetbrains = JetBrains_Mono({
+const jetbrains = localFont({
+  src: "./fonts-files/jetbrains-mono.woff2",
   variable: "--font-jetbrains",
-  subsets: ["latin"],
-  weight: ["500"],
+  weight: "500",
 });
 
 export const fontVariables = `${sora.variable} ${manrope.variable} ${jetbrains.variable}`;
